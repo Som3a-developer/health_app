@@ -1,6 +1,6 @@
-# FitLife – Healthy Lifestyle Flutter App
+<p align="center"><img src="assets/header.svg" alt="FitLife" width="100%"></p>
 
-Complete Flutter frontend with Provider state management, wired to your Node.js backend.
+Flutter app for tracking calories, meals, workouts, water, sleep, weight and daily goals. State management with Provider. It talks to a REST API under `/api` (the [Graduation-Project](https://github.com/Som3a-developer/Graduation-Project) Node.js API uses the same routes and JSON fields).
 
 ## Screens
 
@@ -24,7 +24,6 @@ Complete Flutter frontend with Provider state management, wired to your Node.js 
 
 ### 1. Install dependencies
 ```bash
-cd fitness_app
 flutter pub get
 ```
 
@@ -78,11 +77,3 @@ lib/
 | Open Food Facts barcode | `AddMealScreen._lookupBarcode()` |
 | Token persistence | `ApiService.saveToken()` / `getToken()` |
 | State management | `AppProvider` (Provider pattern) |
-
-## Colors
-| Token | Hex | Use |
-|-------|-----|-----|
-| primary | #2ECC8F | Steps, main green |
-| caloriesColor | #E07B54 | Calories, running |
-| activityColor | #9B8FE8 | Activity, purple |
-| background | #F2F4F7 | App bg |
